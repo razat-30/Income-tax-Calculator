@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(https://image.slidesdocs.com/responsive-images/background/tax-concept-art-3d-rendering-of-a-calculator-with-pastel-colors-and-coins-powerpoint-background_96b28933b8__960_540.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100dvh;
+    overflow: hidden;
+   
+}
+
+#parent{
+    margin-left: 2rem;
+}
+
+h1{
+    font-size: 3rem;
+    color: #fff;
+    filter: drop-shadow(1px 2px 3px black);
+}
+
+label{
+    color: #fff;
+    font-size: 1.5rem;
+    filter: drop-shadow(1px 2px 3px black);
+
+}
+
+input{
+    height: 30px;
+    border-radius: 10px;
+    border: 2px solid rgb(201, 200, 196);
+    font-weight: 600;
+}
+
+button{
+    width: 11rem;
+    height:2rem;
+    border-radius: 10px;
+    border: 1px solid #8d8989;
+    /* background: linear-gradient(gold,brown); */
+    background-color: transparent;
+    color: #fff;
+    font-size: 1.1rem;
+    cursor: pointer;
+    filter: drop-shadow(1px 2px 1px black);
+
+}
+
+h2{
+    color: #fff;
+    filter: drop-shadow(1px 2px 3px black);
+    font-size: 2.2rem;
+
+}
